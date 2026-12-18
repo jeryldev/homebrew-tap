@@ -12,7 +12,7 @@ brew tap jeryldev/tap
 
 ### dev-session-manager
 
-Quick development session bootstrapping with tmux.
+Manage tmux sessions, Git worktrees and agent workflows from the terminal.
 
 ```zsh
 brew install jeryldev/tap/dev-session-manager
@@ -23,6 +23,11 @@ Or after tapping:
 ```zsh
 brew install dev-session-manager
 ```
+
+Run `dev help` for commands and shortcuts. For optional project setup, run
+`dev factory onboard --preview` inside a Git checkout. Review the proposed checks
+and tools with `dev factory onboard` before saving. The [factory guide](https://github.com/jeryldev/dev-session-manager/blob/main/docs/factory.md#one-time-project-setup)
+covers one-time approval, manual checks and supervised execution.
 
 **Repository:** [jeryldev/dev-session-manager](https://github.com/jeryldev/dev-session-manager)
 

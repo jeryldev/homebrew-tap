@@ -1,8 +1,8 @@
 class DevSessionManager < Formula
   desc "Quick development session bootstrapping with tmux"
   homepage "https://github.com/jeryldev/dev-session-manager"
-  url "https://github.com/jeryldev/dev-session-manager/archive/refs/tags/v3.13.0.tar.gz"
-  sha256 "6826c1c6d06eab95c06843887c1d09c94ca1d736ed467fdde4b1b000015125ee"
+  url "https://github.com/jeryldev/dev-session-manager/archive/refs/tags/v3.14.0.tar.gz"
+  sha256 "47a94b2b978460896167b2c20a1fb398507e27d65c75700a09a118c8adca9a1b"
   license "MIT"
 
   depends_on "tmux"
@@ -13,6 +13,8 @@ class DevSessionManager < Formula
 
   test do
     assert_match "v#{version}", shell_output("#{bin}/dev version")
-    assert_match "Dev session manager", shell_output("#{bin}/dev help")
+    help = shell_output("#{bin}/dev help")
+    assert_match "Dev session manager", help
+    assert_match "dev factory onboard", help
   end
 end
