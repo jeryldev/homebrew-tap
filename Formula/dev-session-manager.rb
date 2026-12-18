@@ -1,8 +1,8 @@
 class DevSessionManager < Formula
   desc "Quick development session bootstrapping with tmux"
   homepage "https://github.com/jeryldev/dev-session-manager"
-  url "https://github.com/jeryldev/dev-session-manager/archive/refs/tags/v3.12.0.tar.gz"
-  sha256 "14f63d46d81aa98d9b290657565055b4a4da8e68fb2c846fb1340d03edb6ed5d"
+  url "https://github.com/jeryldev/dev-session-manager/archive/refs/tags/v3.13.0.tar.gz"
+  sha256 "6826c1c6d06eab95c06843887c1d09c94ca1d736ed467fdde4b1b000015125ee"
   license "MIT"
 
   depends_on "tmux"
