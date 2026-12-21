@@ -33,6 +33,11 @@ To preview the optional [delivery contract](https://github.com/jeryldev/dev-sess
 for a new project, run `dev factory onboard --contract --preview`. Existing
 profiles stay unchanged when you upgrade.
 
+Use `dev factory lanes` to inspect worktrees, including those without an open
+tmux tab. To [follow a pull request](https://github.com/jeryldev/dev-session-manager/blob/main/docs/factory.md#follow-a-pull-request),
+run `dev factory follow 42 --refresh` with your PR number. Use
+`dev factory retro --merges` to review outstanding QA and retrospectives.
+
 **Repository:** [jeryldev/dev-session-manager](https://github.com/jeryldev/dev-session-manager)
 
 ### kb
