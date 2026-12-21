@@ -29,6 +29,10 @@ Run `dev help` for commands and shortcuts. For optional project setup, run
 and tools with `dev factory onboard` before saving. The [factory guide](https://github.com/jeryldev/dev-session-manager/blob/main/docs/factory.md#one-time-project-setup)
 covers one-time approval, manual checks and supervised execution.
 
+To preview the optional [delivery contract](https://github.com/jeryldev/dev-session-manager/blob/main/docs/factory.md#delivery-contract)
+for a new project, run `dev factory onboard --contract --preview`. Existing
+profiles stay unchanged when you upgrade.
+
 **Repository:** [jeryldev/dev-session-manager](https://github.com/jeryldev/dev-session-manager)
 
 ### kb
