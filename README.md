@@ -38,6 +38,11 @@ tmux tab. To [follow a pull request](https://github.com/jeryldev/dev-session-man
 run `dev factory follow 42 --refresh` with your PR number. Use
 `dev factory retro --merges` to review outstanding QA and retrospectives.
 
+Press **prefix + F**, then **u** to [preview worktree reuse](https://github.com/jeryldev/dev-session-manager/blob/main/docs/factory.md#reuse-a-dedicated-lane)
+in a selected lane, or run `dev factory reuse --dry-run` there. Automatic reuse
+requires explicit approval, a standalone automation profile and verified closeout.
+Managed projects keep their own controller.
+
 **Repository:** [jeryldev/dev-session-manager](https://github.com/jeryldev/dev-session-manager)
 
 ### kb

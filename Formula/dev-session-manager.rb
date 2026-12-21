@@ -1,8 +1,8 @@
 class DevSessionManager < Formula
   desc "Quick development session bootstrapping with tmux"
   homepage "https://github.com/jeryldev/dev-session-manager"
-  url "https://github.com/jeryldev/dev-session-manager/archive/refs/tags/v3.16.0.tar.gz"
-  sha256 "b8bedb4aee0e9d32988d7c5f0954b3f3ace66c140bd0a490671ea67ef23819fe"
+  url "https://github.com/jeryldev/dev-session-manager/archive/refs/tags/v3.17.0.tar.gz"
+  sha256 "6a45fcc2db671ac9167a8c5705e28ce52b8a5f7c635b1dd66786c046746871b5"
   license "MIT"
 
   depends_on "tmux"
@@ -19,6 +19,7 @@ class DevSessionManager < Formula
     assert_match "dev factory report --check", help
     assert_match "dev factory account", help
     assert_match "dev factory lanes", help
+    assert_match "dev factory reuse", help
     assert_match "dev factory follow", help
     assert_match "dev factory retro --merges", help
   end
