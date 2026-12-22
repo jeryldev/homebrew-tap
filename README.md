@@ -39,9 +39,12 @@ run `dev factory follow 42 --refresh` with your PR number. Use
 `dev factory retro --merges` to review outstanding QA and retrospectives.
 
 Press **prefix + F**, then **u** to [preview worktree reuse](https://github.com/jeryldev/dev-session-manager/blob/main/docs/factory.md#reuse-a-dedicated-lane)
-in a selected lane, or run `dev factory reuse --dry-run` there. Automatic reuse
-requires explicit approval, a standalone automation profile and verified closeout.
-Managed projects keep their own controller.
+in a selected lane, or run `dev factory reuse --dry-run` there. In an approved
+standalone lane, use `--reset` for the next independent goal, `--stack GOAL`
+for dependent work, `--resume TASK` to return to an existing task, or `--park`
+to leave the worktree idle. Use `dev factory reuse --help` for all options.
+Automatic dispatch requires a standalone automation profile. Managed projects
+keep their existing controller and queue.
 
 **Repository:** [jeryldev/dev-session-manager](https://github.com/jeryldev/dev-session-manager)
 
