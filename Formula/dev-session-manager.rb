@@ -1,8 +1,8 @@
 class DevSessionManager < Formula
   desc "Quick development session bootstrapping with tmux"
   homepage "https://github.com/jeryldev/dev-session-manager"
-  url "https://github.com/jeryldev/dev-session-manager/archive/refs/tags/v3.19.0.tar.gz"
-  sha256 "3004d35c68ebe235f6459d6d2b5fd59c488a5e8875b80162189a143e5b53a226"
+  url "https://github.com/jeryldev/dev-session-manager/archive/refs/tags/v3.20.0.tar.gz"
+  sha256 "234d837541d8304ae2b9ec30466d6f6607e47e9c5ef1b9a0213c0c594a439c05"
   license "MIT"
 
   depends_on "tmux"
@@ -27,7 +27,7 @@ class DevSessionManager < Formula
     end
     assert_match "dev factory managed", help
     managed = shell_output("#{bin}/dev factory managed --help")
-    %w[--approve --once --watch --disable].each do |flag|
+    %w[--observe --ledger --approve --once --watch --disable].each do |flag|
       assert_match flag, managed
     end
     assert_match "--prepare", shell_output("#{libexec}/dsm-allocator-one --help")

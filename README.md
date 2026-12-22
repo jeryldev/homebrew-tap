@@ -47,7 +47,13 @@ Automatic dispatch requires a standalone automation profile. Managed projects
 keep their existing controller and queue.
 
 Use `dev factory managed` for a local preview of Agent Grid external
-worktrees. Homebrew includes the optional Allocator One bridge at
+worktrees. In the Allocator One primary checkout, `dev factory managed --observe`
+reads GitHub, Harness and enforced RCL status once. Add `--ledger FILE` to
+[check the last closeout](https://github.com/jeryldev/dev-session-manager/blob/main/docs/factory.md#observe-allocator-one).
+Observation requires authenticated `gh` and `infraone` CLIs and works without
+the bridge or handoff approval.
+
+Homebrew includes the optional Allocator One bridge at
 `$(brew --prefix jeryldev/tap/dev-session-manager)/libexec/dsm-allocator-one`.
 Installing it leaves managed automation disabled. Review the
 [controller setup and recovery guide](https://github.com/jeryldev/dev-session-manager/blob/main/docs/factory.md#automatic-agent-grid-handoffs)
