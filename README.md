@@ -46,6 +46,13 @@ to leave the worktree idle. Use `dev factory reuse --help` for all options.
 Automatic dispatch requires a standalone automation profile. Managed projects
 keep their existing controller and queue.
 
+Use `dev factory managed` for a local preview of Agent Grid external
+worktrees. Homebrew includes the optional Allocator One bridge at
+`$(brew --prefix jeryldev/tap/dev-session-manager)/libexec/dsm-allocator-one`.
+Installing it leaves managed automation disabled. Review the
+[controller setup and recovery guide](https://github.com/jeryldev/dev-session-manager/blob/main/docs/factory.md#automatic-agent-grid-handoffs)
+before approving a pool or configuring database preparation.
+
 **Repository:** [jeryldev/dev-session-manager](https://github.com/jeryldev/dev-session-manager)
 
 ### kb
